@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Oil & Gas Engineering Solutions</title>
+    <link rel="icon" href="ark_favicon_2.ico" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container justify-content-center">
+
+            <!-- <a class="navbar-brand logo-text d-flex align-items-center" href="#">ARK Global Engineering</a> -->
+            <a class="navbar-brand logo-animate logo-text d-flex align-items-center" href="#">
+                <span class="logo-text">ARK</span>
+                <span class="logo-line"></span>
+                <span class="logo-sub">Global Engineering</span>
+            </a>
+
+            <!-- SINGLE TOGGLER (RIGHT SIDE ONLY) -->
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <!-- <span class="navbar-toggler-icon"></span> -->
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Menu + CTA -->
+            <!-- COLLAPSIBLE MENU -->
+
+            <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+
+                <!-- CENTER LINKS -->
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Right CTA -->
+            <div class="d-none d-lg-block">
+                <a href="#contact" class="btn btn-quote">
+                    <i class="bi bi-chat-dots"></i>
+                    Get a Quote
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Header Slider -->
+    <header class="header-slider">
+        <div id="mainSlider" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+
+                <div class="carousel-item active" data-bs-interval="5000">
+                    <img src="images/header-slider-1-2.jpg" class="d-block w-100" alt="Oil & Gas">
+                    <div class="carousel-caption">
+                        <h1 class="animate-text">Oil & Gas Engineering Excellence</h1>
+                        <p class="animate-text delay-1">
+                            Upstream • Midstream • Downstream Solutions
+                        </p>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="images/power-plant-epc.png" class="d-block w-100" alt="Power Plant">
+                    <div class="carousel-caption">
+                        <h1 class="animate-text">Power Plant & EPC Projects</h1>
+                        <p class="animate-text delay-1">
+                            Thermal • Renewable • Transmission
+                        </p>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="images/header-slider-3.jpg" class="d-block w-100" alt="Infrastructure">
+                    <div class="carousel-caption">
+                        <h1 class="animate-text">Infrastructure & Civil Engineering</h1>
+                        <p class="animate-text delay-1">
+                            Industrial • Commercial • Urban Development
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Services -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <h1 class="text-center mb-4 reveal fw-bold">Our Services</h1>
+            <!-- Section Heading -->
+            <div class="text-center mb-3">
+                <!-- <h3 class="mt-3">What We Do</h3> -->
+                <p class="text-muted mt-1 section-subtitle">
+                    What is included in our work
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+
+                <!-- Service 1 -->
+                <div class="col-md-6 reveal reveal-delay-1">
+                    <div class="service-box h-100">
+                        <div class="icon-box">
+                            <i class="bi bi-diagram-3-fill"></i>
+                        </div>
+                        <h5>Oil & Gas Engineering</h5>
+                        <p>
+                            Complete engineering solutions for upstream, midstream,
+                            and downstream oil & gas projects including pipelines,
+                            refineries, and processing facilities.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-md-6 reveal reveal-delay-1">
+                    <div class="service-box h-100">
+                        <div class="icon-box">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+                        <h5>Power & Energy Solutions</h5>
+                        <p>
+                            Design, execution, and maintenance of thermal,
+                            renewable, and hybrid power plants with high safety
+                            and performance standards.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-md-6 reveal reveal-delay-1">
+                    <div class="service-box h-100">
+                        <div class="icon-box">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <h5>EPC & Project Management</h5>
+                        <p>
+                            End-to-end EPC services covering engineering,
+                            procurement, construction, commissioning,
+                            and project management.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-md-6 reveal reveal-delay-1">
+                    <div class="service-box h-100">
+                        <div class="icon-box">
+                            <i class="bi bi-buildings-fill"></i>
+                        </div>
+                        <h5>Civil & Infrastructure</h5>
+                        <p>
+                            Industrial civil works, foundations, structural
+                            engineering, and infrastructure development for
+                            large-scale projects.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Industries We Cater To -->
+        <section id="industries" class="section-padding">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="section-tag mb-3 reveal">Sectors</span>
+                    <h2 class="reveal fw-bold">Industries We Cater To</h2>
+                    <p class="text-muted mt-4 industry-section-subtitle">
+                        Serving diverse industrial sectors with specialized engineering solutions
+                    </p>
+                </div>
+
+                <!-- <div class="row g-4"> -->
+
+                <!-- Row 1: Image | Content -->
+                <div class="row align-items-center mb-5 reveal reveal-delay-1">
+                    <div class="col-md-6">
+                        <div class="industry-img-wrap">
+                            <img src="images/oil-gas-service.jpg"
+                                class="img-fluid rounded industry-img industry-animate" alt="Oil and Gas">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="industry-text">
+                            <div class="industry-icon">
+                                <i class="bi bi-fuel-pump-fill"></i>
+                            </div>
+                            <h4 class="industry-title">Oil & Gas - Onshore, Offshore & Marine</h4>
+                            <p>
+                                We support major national and international oil companies with licensed, prequalified
+                                manpower services across upstream, midstream, and downstream operations.
+                                Engineering solutions for upstream, midstream and downstream
+                                oil & gas projects including refineries, pipelines and
+                                processing facilities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Content | Image -->
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-6 order-md-2 reveal reveal-right reveal-delay-1">
+                        <div class="industry-img-wrap">
+                            <img src="images/power-plant-service.jpg"
+                                class="img-fluid rounded industry-img industry-animate" alt="Power Plant">
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1 reveal reveal-left reveal-delay-1">
+                        <div class="industry-text">
+                            <div class="industry-icon">
+                                <i class="bi bi-lightning-fill"></i>
+                            </div>
+                            <h4 class="industry-title">Power & Energy</h4>
+                            <p>
+                                Our workforce solutions support conventional and renewable power projects, ensuring
+                                availability of qualified technical and managerial personnel throughout the project
+                                lifecycle.
+                                Design, execution and maintenance of thermal and renewable
+                                power generation facilities with high safety and efficiency.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Image | Content -->
+                <div class="row align-items-center mb-5 reveal reveal-delay-1">
+                    <div class="col-md-6">
+                        <div class="industry-img-wrap">
+                            <img src="images/EPC-service-2.jpg" class="img-fluid rounded industry-img industry-animate"
+                                alt="Engineering">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="industry-text">
+                            <div class="industry-icon">
+                                <i class="bi bi-life-preserver"></i>
+                            </div>
+                            <h4 class="industry-title">Engineering & EPC</h4>
+                            <p>
+                                End-to-end EPC services covering engineering, procurement,
+                                construction, commissioning and project management.
+                                Manpower solutions across the entire asset lifecycle — from EPC execution to long-term
+                                Operations & Maintenance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4: Content | Image -->
+                <div class="row align-items-center">
+                    <div class="col-md-6 order-md-2 reveal reveal-right reveal-delay-1">
+                        <div class="industry-img-wrap">
+                            <img src="images/header-slider-1-1.jpg"
+                                class="img-fluid rounded industry-img industry-animate" alt="Infrastructure">
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1 reveal reveal-left reveal-delay-1">
+                        <div class="industry-text">
+                            <div class="industry-icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <h4 class="industry-title">Civil & Infrastructure</h4>
+                            <p>
+                                We provide skilled manpower and recruitment services for large-scale infrastructure and
+                                civil projects, supporting both EPC contractors and government entities.
+                                Industrial civil works, foundations, structural engineering
+                                and urban development projects.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section-padding bg-light reveal reveal-delay-1">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Key Projects</h2>
+                    <p class="text-muted mt-4">
+                        Proven delivery of complex engineering and infrastructure projects
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Project 1 -->
+                    <div class="col-md-4">
+                        <div class="project-card">
+                            <img src="images/civil-infra-service.jpg" alt="Oil Refinery Expansion">
+                            <div class="project-overlay">
+                                <span class="project-tag">Oil & Gas</span>
+                                <h4>Oil Refinery Expansion</h4>
+                                <p>
+                                    Capacity expansion and modernization of refinery units
+                                    with advanced process integration.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="col-md-4">
+                        <div class="project-card">
+                            <img src="images/project-img-2-2.jpg" alt="Combined Cycle Power Plant">
+                            <div class="project-overlay">
+                                <span class="project-tag">Power</span>
+                                <h4>Combined Cycle Power Plant</h4>
+                                <p>
+                                    Engineering and construction of high-efficiency
+                                    combined cycle power generation facility.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="col-md-4">
+                        <div class="project-card">
+                            <img src="images/project-img-1.jpg" alt="Pipeline Infrastructure">
+                            <div class="project-overlay">
+                                <span class="project-tag">Infrastructure</span>
+                                <h4>Pipeline & Infrastructure Development</h4>
+                                <p>
+                                    Design and execution of cross-country pipelines and
+                                    associated infrastructure works.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-padding">
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- Left: Image -->
+                    <div class="col-md-6 reveal reveal-left reveal-delay-1">
+                        <div class="about-image">
+                            <img src="images/about-us.jpg" alt="About Company">
+                        </div>
+                    </div>
+
+                    <!-- Right: Content -->
+                    <div class="col-md-6 reveal reveal-right reveal-delay-1">
+                        <span class="section-tag">About Us</span>
+                        <h2 class="fw-bold mt-3">
+                            Engineering Excellence Across Energy & Infrastructure
+                        </h2>
+
+                        <p class="text-muted mt-3">
+                            We specialize in offering end-to-end project lifecycle services
+                            – from design engineering to construction,
+                            and from technical manpower deputation to operations & maintenance.
+                        </p>
+
+                        <p class="text-muted">
+                            We empower leading organizations in Engineering, Oil & Gas, Power & Energy,
+                            and Infrastructure by delivering project-ready talent
+                            that drives speed, safety, and cost efficiency.
+                        </p>
+
+                        <!-- Highlights -->
+                        <div class="about-features mt-4">
+                            <div class="feature-item">
+                                ✔ End-to-end EPC capabilities
+                            </div>
+                            <div class="feature-item">
+                                ✔ Industry-compliant safety standards
+                            </div>
+                            <div class="feature-item">
+                                ✔ Proven project delivery expertise
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="row mt-4">
+                            <div class="col-4">
+                                <div class="about-stat">
+                                    <h3>15+</h3>
+                                    <span>Years Experience</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="about-stat">
+                                    <h3>120+</h3>
+                                    <span>Projects Delivered</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="about-stat">
+                                    <h3>10+</h3>
+                                    <span>Countries Served</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact -->
+
+        <section id="contact" class="section-padding bg-light reveal reveal-delay-1">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <span class="section-tag mb-3">Contact Us</span>
+                    <h2 class="fw-bold">Get In Touch</h2>
+                    <p class="text-muted mt-4 reveal reveal-right reveal-delay-1">
+                        Let’s discuss your engineering and infrastructure requirements
+                    </p>
+                </div>
+
+                <!-- Contact Wrapper -->
+                <div class="contact-wrapper">
+
+                    <!-- Top Content -->
+                    <div class="row g-0">
+
+                        <!-- Form -->
+                        <div class="col-lg-7">
+                            <div class="contact-card contact-form">
+                                <h5 class="mb-4">Send Us a Message</h5>
+
+                                <form id="contactForm" class="needs-validation" novalidate>
+
+                                    <!-- Success Message -->
+                                    <div class="alert alert-success d-none" id="successMessage">
+                                        ✅ Thank you! Your message has been sent successfully.
+                                    </div>
+
+                                    <!-- Hidden Time Field -->
+                                    <input type="hidden" name="time" id="time">
+
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <input type="text" class="form-control" name="name" placeholder="Full Name"
+                                                required>
+                                            <div class="invalid-feedback">
+                                                Name is required
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <input type="email" class="form-control" name="reply_to"
+                                                placeholder="Email Address" required>
+                                            <div class="invalid-feedback">
+                                                Please enter a valid email address
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <input type="text" class="form-control" name="phone"
+                                                placeholder="Phone Number" required>
+                                            <div class="invalid-feedback">
+                                                Phone number is required
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <input type="text" class="form-control" name="subject"
+                                                placeholder="Subject">
+                                        </div>
+
+                                        <div class="col-12">
+                                            <textarea class="form-control" name="message" rows="4"
+                                                placeholder="Your message" required></textarea>
+                                            <div class="invalid-feedback">
+                                                Message is required
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-theme">
+                                                Send Message
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Info -->
+                        <div class="col-lg-5">
+                            <div class="contact-card contact-info contact-info-box">
+                                <h5 class="mb-4">Contact Information</h5>
+
+                                <div class="contact-item reveal reveal-right reveal-delay-1">
+                                    <span class="contact-icon">
+                                        <i class="bi bi-geo-alt-fill"></i>
+                                    </span>
+                                    <div>
+                                        <strong>Address</strong>
+                                        <p>Corporate Office, Chennai</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item reveal reveal-right reveal-delay-1">
+                                    <span class="contact-icon">
+                                        <i class="bi bi-telephone-fill"></i>
+                                    </span>
+                                    <div>
+                                        <strong>Phone</strong>
+                                        <p>+91 98765 43210</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item reveal reveal-right reveal-delay-1">
+                                    <span class="contact-icon">
+                                        <i class="bi bi-envelope-fill"></i>
+                                    </span>
+                                    <div>
+                                        <strong>Email</strong>
+                                        <p>support@arksoftec.com</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Sticky Map Bottom -->
+                    <div class="contact-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3942.8429958151332!2d78.13579519999999!3d8.8008171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b03efbfc033a9b1%3A0xf8686ba12b11df7a!2sMangal%20MALL!5e0!3m2!1sen!2sin!4v1750747959235!5m2!1sen!2sin"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <!-- Company Info -->
+                    <div class="col-lg-4 col-md-6">
+                        <h5 class="footer-title">ARK Global Engineering</h5>
+                        <p class="footer-text">
+                            Delivering end-to-end engineering solutions across oil & gas,
+                            power plants, civil and infrastructure projects with quality
+                            and reliability.
+                        </p>
+
+                        <!-- Social Icons -->
+                        <div class="footer-social">
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Pages -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">Pages</h5>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Support -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Support</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">FAQs</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Certifications & Compliance</h5>
+                        <ul class="footer-links footer-certifications">
+                            <li>
+                                <i class="bi bi-patch-check-fill"></i>
+                                ISO 9001 – Quality Management
+                            </li>
+                            <li>
+                                <i class="bi bi-patch-check-fill"></i>
+                                ISO 14001 – Environmental Management
+                            </li>
+                            <li>
+                                <i class="bi bi-patch-check-fill"></i>
+                                ISO 45001 – Occupational Health & Safety
+                            </li>
+                            <li>
+                                <i class="bi bi-patch-check-fill"></i>
+                                API Standards Compliance
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Bottom -->
+                <div class="footer-bottom">
+                    <p>
+                        © 2026 ARK Global Engineering. All Rights Reserved.
+                    </p>
+                </div>
+
+            </div>
+        </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Scroll To Top Button -->
+        <button id="scrollTopBtn" title="Go to top">
+            <span class="chevron"></span>
+        </button>
+
+        <script>
+            const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 300) {
+                    scrollTopBtn.style.display = "flex";
+                } else {
+                    scrollTopBtn.style.display = "none";
+                }
+            });
+
+            scrollTopBtn.addEventListener("click", () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        </script>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const reveals = document.querySelectorAll(".reveal");
+
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("active");
+                                observer.unobserve(entry.target); // animate once
+                            }
+                        });
+                    },
+                    {
+                        threshold: 0.2
+                    }
+                );
+
+                reveals.forEach(reveal => observer.observe(reveal));
+            });
+        </script>
+
+        <!-- EmailJS SDK -->
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+        <script>
+            // Initialize EmailJS
+            emailjs.init("CSyXsDb1uMNmtujNI");
+
+            // Contact Form Submission
+            const form = document.getElementById("contactForm");
+            const successMessage = document.getElementById("successMessage");
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                // Bootstrap validation
+                if (!form.checkValidity()) {
+                    form.classList.add("was-validated");
+                    return;
+                }
+
+                // Add current time to hidden field
+                const timeField = form.querySelector('[name="time"]');
+                if (timeField) {
+                    timeField.value = new Date().toLocaleString();
+                }
+
+                // Send form via EmailJS
+                emailjs.sendForm(
+                    "service_k5279yp",      // Your EmailJS service ID
+                    "template_l60s6oe",     // Your EmailJS template ID
+                    form
+                ).then(() => {
+                    // Show success message
+                    successMessage.classList.remove("d-none");
+
+                    // Reset form and validation
+                    form.reset();
+                    form.classList.remove("was-validated");
+                }).catch((error) => {
+                    console.error("EmailJS Error:", error);
+                    alert("Failed to send message. Please try again.");
+                });
+            });
+        </script>
+
+        <script>
+            window.addEventListener("load", () => {
+                const line = document.querySelector(".logo-line");
+                if (line) {
+                    line.classList.add("animate");
+                }
+            });
+        </script>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const toggler = document.querySelector(".custom-toggler");
+                const navMenu = document.getElementById("navMenu");
+                const navLinks = document.querySelectorAll(".nav-link");
+
+                // Toggle X icon
+                navMenu.addEventListener("shown.bs.collapse", () => {
+                    toggler.classList.add("active");
+                });
+
+                navMenu.addEventListener("hidden.bs.collapse", () => {
+                    toggler.classList.remove("active");
+                });
+
+                // Auto close on menu click (mobile)
+                navLinks.forEach(link => {
+                    link.addEventListener("click", () => {
+                        if (window.innerWidth < 992) {
+                            const bsCollapse = bootstrap.Collapse.getInstance(navMenu);
+                            if (bsCollapse) bsCollapse.hide();
+                        }
+                    });
+                });
+            });
+        </script>
+
+
+</body>
+
+</html>
